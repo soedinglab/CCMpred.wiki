@@ -15,7 +15,7 @@ If you only care about a qualitative prediction of which residues are most likel
 Please format the alignments in the PSICOV format - one sequence per line, upper-case single-letter-code with no identifiers. Gaps should be denoted by the `-` symbol. You can find an example alignment in [example/1atzA.aln](https://github.com/soedinglab/CCMpred/blob/master/example/1atzA.aln)
 
 ### What is the recommended workflow of generating alignments for CCMpred?
-We recommend using HHblits to generate alignments with the following parameters (the 100000 values and the -all parmeter are so that more sequences are returned, in addition we use 3 iterations and an E-Value cutoff of $10^{-3}$):
+We recommend using HHblits to generate alignments with the following parameters (the 100000 values and the -all parmeter are so that more sequences are returned, in addition we use 3 iterations and an E-Value cutoff of `10^-3`:
 
     hhblits -maxfilt 100000 -realign_max 100000 -d uniprot20 -all -B 100000 -Z 100000 -n 3 -e 0.001
 
